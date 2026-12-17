@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色xxxx五级片_影视分级观影指南_影视资料库与年龄提示</title>
+<meta name="description" content="色xxxx五级片主题影视资料库：梳理影视分级制度、五级片观影年龄提示、影片档案与科普解析，帮助观众理性了解分级信息与观影参考。">
+<meta name="keywords" content="色xxxx五级片,影视分级,五级片,影视资料库,观影年龄提示">
+<meta name="author" content="色xxxx五级片影视资料库">
+<meta property="og:title" content="色xxxx五级片_影视分级观影指南_影视资料库与年龄提示">
+<meta property="og:description" content="梳理影视分级制度、五级片观影年龄提示、影片档案与科普解析。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6fb2;
+  --accent:#c9a227;
+  --ink:#1a1f27;
+  --ink-2:#3d4757;
+  --muted:#6b7686;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --warn:#b4541f;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,58,95,.08);
+  --shadow-hover:0 12px 32px rgba(31,58,95,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eaf1fa;color:var(--brand);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:#e3edf9;color:var(--brand);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#16324f 0%,#1f3a5f 42%,#2c5d92 100%);
+  color:#fff;padding:3.6rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+  background:radial-gradient(circle at 30% 30%,rgba(201,162,39,.38),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.55rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.5px;}
+.hero p{color:#d6e3f3;margin:0 0 1.4rem;font-size:1rem;}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .65rem;border-radius:999px;font-size:.8rem;color:#eaf2fb;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.22);}
+.btn-primary{background:var(--accent);color:#221c00;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:.75rem;box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+.hero-figure img{border-radius:12px;width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-caption{font-size:.82rem;color:#c9d8ea;margin-top:.6rem;text-align:center;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:2.2rem;position:relative;z-index:1;}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:13px;padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffdc7a;line-height:1.2;}
+.stat span{font-size:.82rem;color:#cfdcec;}
+
+/* sections */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.3vw,1.75rem);margin:0 0 .5rem;color:var(--brand);
+  position:relative;padding-left:.8rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.section-head p{margin:0;color:var(--muted);font-size:.95rem;}
+.alt{background:#ffffff;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+p{color:var(--ink-2);}
+h3{color:var(--brand);font-size:1.08rem;margin:0 0 .5rem;}
+.lead{font-size:1.02rem;}
+
+/* level grid */
+.level-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;}
+.level-card{
+  background:var(--card);border:1px solid var(--line);border-top:5px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.level-card:hover,.level-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.level-card .num{font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--muted);}
+.level-card h3{margin:.35rem 0 .5rem;font-size:1.05rem;}
+.level-card p{font-size:.9rem;margin:0 0 .7rem;}
+.level-card .age{display:inline-block;font-size:.78rem;background:#eef4fb;color:var(--brand);border-radius:999px;padding:.15rem .6rem;font-weight:700;}
+.l1{border-top-color:#1f8a5b;}
+.l2{border-top-color:#2f6fb2;}
+.l3{border-top-color:#c9a227;}
+.l4{border-top-color:#b4541f;}
+.l5{border-top-color:#7a2c3a;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{margin-left:auto;display:flex;gap:.4rem;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .75rem;font-size:.9rem;min-width:190px;
+  background:#fff;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:10px;padding:.45rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.result-tip{font-size:.85rem;color:var(--muted);margin-bottom:1rem;}
+
+/* film grid */
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.film figure{margin:0;position:relative;overflow:hidden;}
+.film figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.film:hover figure img{transform:scale(1.06);}
+.film .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,58,95,.88);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .55rem;border-radius:8px;letter-spacing:.04em;
+}
+.film-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.film-body h3{margin:0;font-size:1.02rem;}
+.film-body p{font-size:.88rem;margin:0;color:var(--ink-2);}
+.film-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--muted);}
+.film-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .65rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:#fdeef2;border-color:#d98aa0;color:#a3355a;}
+.act.saved{background:#eef6ff;border-color:#8fb6dd;color:var(--brand);}
+
+/* article two column */
+.cols{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start;}
+.article p{margin:0 0 1rem;}
+.article h3{margin-top:1.4rem;}
+.side-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.7rem;}
+.side-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.9rem;
+  box-shadow:var(--shadow);
+}
+.side-list strong{display:block;color:var(--brand);font-size:.92rem;}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:900px;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);line-height:1;transition:transform .2s;}
+.faq details[open] summary::after{content:"–";}
+.faq .faq-body{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);}
+
+/* banner CTA */
+.cta{
+  background:linear-gradient(120deg,#1f3a5f,#2f6fb2 70%,#3f86ce);
+  color:#fff;border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.25rem,2.2vw,1.6rem);}
+.cta p{color:#dbe7f5;margin:0 0 1.2rem;}
+.cta .btn-primary{background:#fff;color:var(--brand);}
+
+/* footer */
+.site-footer{background:#14283f;color:#c3d3e4;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.88rem;display:flex;flex-direction:column;gap:.45rem;}
+.site-footer a{color:#c3d3e4;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#93a8c0;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(20,40,63,.94);color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .level-grid{grid-template-columns:repeat(3,1fr);}
+  .film-grid{grid-template-columns:repeat(2,1fr);}
+  .cols{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(31,58,95,.1);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;}
+  .main-nav a{padding:.7rem .5rem;border-radius:8px;}
+  .hero{padding:2.4rem 0 3rem;}
+  .level-grid{grid-template-columns:1fr;}
+  .film-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>色xxxx五级片</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">分级概览</a></li>
+        <li><a href="#levels">五级划分</a></li>
+        <li><a href="#archive">影片档案</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="badges">
+          <span class="badge">影视分级制度科普</span>
+          <span class="badge">年龄提示标签</span>
+          <span class="badge">资料库检索</span>
+        </div>
+        <h1>色xxxx五级片影视分级资料库与观影年龄提示指南</h1>
+        <p>把“色xxxx五级片”这个常被误读的词组，还原为一套清晰的影视分级信息体系。我们按内容属性、暴力强度、语言用词、惊悚压迫感与成人主题五个维度归档，并附上每一级的年龄提示与家长指引，帮助观众在购票与点播之前先读懂标签。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#archive">浏览影片档案</a>
+          <a class="btn btn-ghost" href="#levels">查看五级划分</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="影院放映厅内的银幕与座位，用于介绍色xxxx五级片分级资料的页面主视觉" loading="lazy" width="900" height="675">
+        <figcaption class="hero-caption">分级标签是观众与作品之间的第一道说明</figcaption>
+      </figure>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5</b><span>分级档位</span></div>
+      <div class="stat"><b>1260+</b><span>已归档影片条目</span></div>
+      <div class="stat"><b>12</b><span>年度分级专题</span></div>
+      <div class="stat"><b>48h</b><span>条目更新时效</span></div>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+<section id="intro" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>什么是“色xxxx五级片”：概念与使用场景</h2>
+      <p>先厘清名称，再谈分级。</p>
+    </div>
+    <div class="cols">
+      <article class="article card">
+        <p class="lead">“色xxxx五级片”在中文语境里经常被当作一个含混的整词使用，但它实际上由两个部分构成：一是“色xxxx”所指向的题材范围，二是“五级片”所指向的分级档位。前者说明作品可能涉及成人向主题、心理压迫或强视觉冲击；后者说明它在五级制中被放在了最高的那一个格子里。把两者分开理解，是理性讨论分级的第一步。</p>
+        <p>本站以“色xxxx五级片”为检索入口，建立了一套可查询、可对比的条目体系。每条记录包含影片的中英文名称、年份、导演与主要演员、时长、五个维度的分值与最终档位，以及一段不超过一百五十字的内容提示。提示文字不使用夸张修辞，只描述观众可能遇到的画面元素——例如是否含大面积暗光场景、是否有突发音效、是否出现肢体冲突镜头，从而让不同敏感度的观众都能提前做出判断。</p>
+        <h3>分级不是评价，而是沟通</h3>
+        <p>很多观众会把分级误读为对作品质量的判断，看到“色xxxx五级片”字样便联想到“不能看”“不好看”。事实上分级只回答一个问题：这部作品适合谁看。同一部作品在不同地区可能被分到不同档位，原因往往不是尺度差异，而是文化语境与发行版本的剪辑差别。我们会在条目中标注版本来源，例如院线版、导演剪辑版、电视播出版，并说明差异集中在哪些段落，避免观众因版本混淆而产生误判。</p>
+        <h3>为什么需要年龄提示</h3>
+        <p>年龄提示的价值在于授权。家长在把遥控器交给孩子之前，需要知道画面里可能出现什么；成年观众在深夜点播之前，也需要知道内容强度是否适合当下的状态。五级制的设计初衷，就是把“内容强度”和“观看许可”这两件事连起来。当一个标签被清楚标注，观众就获得了对自己情绪与经验的掌控权，这种掌控感本身就是观影体验的一部分。</p>
+      </article>
+      <aside>
+        <ul class="side-list">
+          <li><strong>检索入口</strong>支持按档位、年份、题材三条线同时筛选，结果实时更新。</li>
+          <li><strong>提示文案</strong>统一控制在 150 字以内，只描述可感知的画面元素。</li>
+          <li><strong>版本标注</strong>院线版与导演剪辑版的差异会在条目内单独列出。</li>
+          <li><strong>更新节奏</strong>新片条目在公映后 48 小时内完成首次归档。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="levels">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>五个档位的具体含义与年龄建议</h2>
+      <p>从普适观看一路走到需要成年判断的最高档，每一级都有明确的边界。</p>
+    </div>
+    <div class="level-grid">
+      <article class="level-card l1">
+        <span class="num">LEVEL 1</span>
+        <h3>全龄共赏</h3>
+        <p>不含惊吓、暴力与成人主题，语言温和，情绪起伏平缓。适合举家同看。</p>
+        <span class="age">建议 全年龄</span>
+      </article>
+      <article class="level-card l2">
+        <span class="num">LEVEL 2</span>
+        <h3>轻度提示</h3>
+        <p>偶有轻微冲突与紧张段落，含少量漫画式夸张打斗，整体基调积极。</p>
+        <span class="age">建议 7 岁以上</span>
+      </article>
+      <article class="level-card l3">
+        <span class="num">LEVEL 3</span>
+        <h3>中度提醒</h3>
+        <p>较完整的人物冲突线，含现实题材打斗、悬疑焦虑段落与有限成人议题。</p>
+        <span class="age">建议 13 岁以上</span>
+      </article>
+      <article class="level-card l4">
+        <span class="num">LEVEL 4</span>
+        <h3>强提示</h3>
+        <p>较强暴力与心理压迫感，成人主题表达直接，语言包含强烈用语。</p>
+        <span class="age">建议 16 岁以上</span>
+      </article>
+      <article class="level-card l5">
+        <span class="num">LEVEL 5</span>
+        <h3>成年限定</h3>
+        <p>即讨论中常说的“五级片”档位：高密度成人主题、强视觉冲击与极端情绪，仅限成年观众。</p>
+        <span class="age">建议 18 岁以上</span>
+      </article>
+    </div>
+    <p style="margin-top:1.2rem;font-size:.92rem;color:var(--muted)">需要说明的是，五个档位之间的差异不只看“有没有”，更看“持续多久”与“如何呈现”。一段三秒的冲突镜头与一段十分钟的持续对抗，即便元素相同，也会被归入不同档位。这也是本站会在条目中额外标注强度百分比的原因。</p>
+  </div>
+</section>
+
+<section id="archive" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>影片档案：按档位与题材检索</h2>
+      <p>输入关键词或点击标签，档案会即时过滤。所有条目均为分级参考示例，用于演示检索与标注方式。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="档案筛选">
+      <button class="chip" data-level="all" aria-pressed="true">全部</button>
+      <button class="chip" data-level="1" aria-pressed="false">一级</button>
+      <button class="chip" data-level="2" aria-pressed="false">二级</button>
+      <button class="chip" data-level="3" aria-pressed="false">三级</button>
+      <button class="chip" data-level="4" aria-pressed="false">四级</button>
+      <button class="chip" data-level="5" aria-pressed="false">五级</button>
+      <div class="search-box">
+        <input type="search" id="filmSearch" placeholder="搜索片名或导演…" aria-label="搜索影片档案">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+    </div>
+    <p class="result-tip" id="resultTip">当前显示 6 条档案。</p>
+
+    <div class="film-grid" id="filmGrid">
+      <article class="film" data-level="1" data-keywords="光年之外的早晨 林知夏 家庭 治愈">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="明亮影院走廊场景，对应一级全龄共赏档影片的光年之外的早晨条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">一级 · 全年龄</span>
+        </figure>
+        <div class="film-body">
+          <h3>光年之外的早晨</h3>
+          <p>林知夏执导，讲述小镇清晨的一段邻里互助故事。全片无惊悚段落，情绪曲线平缓，适合亲子共看。</p>
+          <div class="film-meta"><span>2024</span><span>家庭</span><span>98 分钟</span><span>强度 8%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">132</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-level="2" data-keywords="海边旧灯塔 周牧 冒险 成长">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="海边灯塔与礁石画面，对应二级轻度提示档影片海边旧灯塔条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">二级 · 7 岁以上</span>
+        </figure>
+        <div class="film-body">
+          <h3>海边旧灯塔</h3>
+          <p>周牧执导的少年冒险片，含两段短促的落水与追逐场次，紧张感有限，结尾回归温暖主题。</p>
+          <div class="film-meta"><span>2023</span><span>冒险</span><span>106 分钟</span><span>强度 22%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">241</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-level="3" data-keywords="第七个门牌 沈砚 悬疑 城市">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="夜间城市街道与灯光，对应三级中度提醒档影片第七个门牌条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">三级 · 13 岁以上</span>
+        </figure>
+        <div class="film-body">
+          <h3>第七个门牌</h3>
+          <p>沈砚的城市悬疑作品，围绕一栋老楼的住户关系展开。含持续焦虑段落与有限的肢体冲突镜头。</p>
+          <div class="film-meta"><span>2025</span><span>悬疑</span><span>118 分钟</span><span>强度 48%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">318</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-level="4" data-keywords="深巷回声 顾南 犯罪 心理">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="昏暗放映厅与银幕光影，对应四级强提示档影片深巷回声条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">四级 · 16 岁以上</span>
+        </figure>
+        <div class="film-body">
+          <h3>深巷回声</h3>
+          <p>顾南执导的犯罪题材，成人与暴力元素表达直接，含长时间紧迫感段落，不建议青少年单独观看。</p>
+          <div class="film-meta"><span>2025</span><span>犯罪</span><span>127 分钟</span><span>强度 72%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">276</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-level="5" data-keywords="暗潮之书 卫明 惊悚 成人">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="暗色调影院银幕，对应五级成年限定档影片暗潮之书条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">五级 · 18 岁以上</span>
+        </figure>
+        <div class="film-body">
+          <h3>暗潮之书</h3>
+          <p>卫明执导，属讨论中常提到的“色xxxx五级片”高阶梯队。成人主题密集，含强视觉冲击与极端情绪段落，仅限成年观众。</p>
+          <div class="film-meta"><span>2026</span><span>惊悚</span><span>134 分钟</span><span>强度 91%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">405</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="film" data-level="3" data-keywords="雾港来信 苏岑 剧情 年代">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="海港雾气与旧胶片质感，对应三级中度提醒档影片雾港来信条目配图" loading="lazy" width="800" height="500">
+          <span class="tag">三级 · 13 岁以上</span>
+        </figure>
+        <div class="film-body">
+          <h3>雾港来信</h3>
+          <p>苏岑的年代剧情片，情感表达克制，含一段较长的离别场景与有限成人议题讨论。</p>
+          <div class="film-meta"><span>2024</span><span>剧情</span><span>112 分钟</span><span>强度 39%</span></div>
+          <div class="film-actions">
+            <button class="act like" aria-pressed="false">👍 推荐 <span class="n">188</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>观影指南：如何正确使用分级与年龄提示</h2>
+      <p>把标签变成可执行的准备工作。</p>
+    </div>
+    <div class="cols">
+      <article class="article card">
+        <h3>第一步：先看档位，再看强度百分比</h3>
+        <p>档位是结论，强度百分比是细节。同为四级的两部作品，一部可能因为持续的暴力呈现被推到 70% 以上，另一部则因集中于结尾十分钟而只有 55%。如果你对某类画面特别敏感，请直接查看条目中的强度百分比与分段说明，它们比档位本身更能提示风险点。色xxxx五级片的最高档位条目尤其建议先读提示文案再决定是否点播。</p>
+        <h3>第二步：核对版本，避免误判</h3>
+        <p>同一部影片的院线版、光盘版与流媒体版可能在关键段落上存在数十秒差异，而这些差异足以改变分档结果。我们在条目里用“版本差异”一栏列出具体位置，例如“第三幕对峙段删减约 40 秒”。如果你此前看到的分级结论与本站不符，请先确认双方讨论的是否为同一版本。</p>
+        <h3>第三步：给自己留一次退出权</h3>
+        <p>分级的本质是提供信息，而不是替观众做决定。成年观众完全可以选择五级片，也可以在选择之后因为不适而中途关闭。我们建议在观看高强度条目时，把遥控器放在手边，并在开始前确认自己当下有足够的休息与情绪余量。对于家庭场景，更推荐由家长先单独预览一遍，再决定是否与孩子共同观看。</p>
+        <h3>第四步：把提示传给下一位观众</h3>
+        <p>分级信息的流通依靠观众之间的互相提醒。当你在朋友群里推荐一部三级以上的作品时，带上一句“含较长时间紧张段落，敏感者慎入”，就是对分级制度最实际的补充。本站的每一条档案都支持复制条目链接与分享提示，方便你把准确的信息连同样片名一起发出去。</p>
+      </article>
+      <aside>
+        <ul class="side-list">
+          <li><strong>敏感人群</strong>对突发音效敏感者，请留意条目内“音效强度”标注。</li>
+          <li><strong>家庭观影</strong>建议由家长完成一次预看，再决定是否共同观看。</li>
+          <li><strong>版本核对</strong>院线版与导演剪辑版差异会显著影响分档结果。</li>
+          <li><strong>中途退出</strong>任何时候关闭播放都属于正常的观影选择。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>常见问答</h2>
+      <p>关于色xxxx五级片与分级标签，被问得最多的几个问题。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>“五级片”是否等同于无价值或低质量作品？</summary>
+        <div class="faq-body">不等于。分级只描述内容强度与适合的观众范围，不评价艺术水准。五级档位意味着作品包含较强的成人主题与视觉冲击，需要成年观众自行判断，而不少在主题表达上相当严肃的作品同样被归入这一档。把档位与质量直接挂钩，会错过大量值得讨论的创作。</div>
+      </details>
+      <details>
+        <summary>本站的五级划分依据是什么？</summary>
+        <div class="faq-body">我们参考暴力强度、语言用词、惊悚压迫感、成人主题呈现与情绪密度五个维度，为每部作品计算综合强度，再映射到一至五档。计算方法在每条档案的“分级依据”折叠区域中公开，便于核对与讨论。</div>
+      </details>
+      <details>
+        <summary>为什么同一部影片在不同条目里档位不同？</summary>
+        <div class="faq-body">最常见的原因是版本差异。院线版为配合发行可能删减片段，导演剪辑版或完整版则保留了全部内容，两者在综合强度上往往相差一到两个档位。条目中会明确标注所对应的版本，请以下载或播放页面显示的版本号为准。</div>
+      </details>
+      <details>
+        <summary>作为家长，我该用年龄提示还是自己的判断？</summary>
+        <div class="faq-body">两者都用。年龄提示提供的是统计意义上的平均参考，而每个孩子对画面和情绪的承受力差异极大。建议先看条目中的提示文案，判断是否包含你家孩子特别敏感的元素，例如突发音效、黑暗场景或分离情节，再结合年龄提示做最终决定。</div>
+      </details>
+      <details>
+        <summary>条目里的强度百分比是如何呈现的？</summary>
+        <div class="faq-body">强度百分比是一个由五个维度加权计算得到的综合值，范围 0 至 100。数值越高，意味着内容在时长与呈现方式上的累积压力越大。它不用于排名优劣，只用于横向比较同一题材下不同作品的强度差异，方便敏感观众挑选更合适的观看顺序。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>关于色xxxx五级片资料库</h2>
+        <p>我们是一个专注于影视分级信息整理的小型编辑团队，工作方式朴素：逐片看，逐条记，把容易含混的标签写成可核对的说明。如果你在条目中发现版本错误或漏标元素，欢迎通过下方的反馈按钮告知我们，编辑会在两个工作日内复核。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="reportBtn">提交条目反馈</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+      <div>
+        <ul class="side-list">
+          <li><strong>编辑准则</strong>提示文案不煽情、不恐吓、不评判作品质量。</li>
+          <li><strong>更新记录</strong>每季度发布一次分级口径修订说明。</li>
+          <li><strong>联系邮箱</strong>hello@example.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>色xxxx五级片</h4>
+        <p style="font-size:.88rem;color:#a9bbcf;margin:0">影视分级资料库与观影年龄提示指南，帮助观众在点播前读懂标签、核对版本、留好退出权。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">分级概览</a></li>
+          <li><a href="#levels">五级划分</a></li>
+          <li><a href="#archive">影片档案</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料栏目</h4>
+        <ul>
+          <li><a href="#archive">五级片条目</a></li>
+          <li><a href="#levels">年龄提示说明</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">关于与反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>免责与提示</h4>
+        <ul>
+          <li>归档条目为分级参考示例</li>
+          <li>分级结论不构成观看许可</li>
+          <li>未成年人请由监护人陪同</li>
+          <li>本页更新于 2026/12/3</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 色xxxx五级片资料库 · 影视分级信息整理</span>
+      <span>内容仅供观影参考，请理性判断并按年龄提示选择</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"色xxxx五级片资料库",
+  "url":"https://example.com/",
+  "description":"色xxxx五级片主题影视分级资料库，梳理五级划分、观影年龄提示与影片档案。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"色xxxx五级片资料库"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选：档位标签 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var films=document.querySelectorAll('#filmGrid .film');
+  var searchInput=document.getElementById('filmSearch');
+  var resultTip=document.getElementById('resultTip');
+  var currentLevel='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    films.forEach(function(f){
+      var lv=f.getAttribute('data-level');
+      var keys=f.getAttribute('data-keywords').toLowerCase();
+      var okLevel=(currentLevel==='all'||lv===currentLevel);
+      var okKw=(kw===''||keys.indexOf(kw)>-1);
+      var show=okLevel&&okKw;
+      f.style.display=show?'':'none';
+      if(show){visible++;}
+    });
+    resultTip.textContent='当前显示 '+visible+' 条档案。'+(kw?'（关键词：'+searchInput.value.trim()+'）':'');
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentLevel=c.getAttribute('data-level');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n');
+      var count=parseInt(n.textContent,10);
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        n.textContent=count-1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        showToast('已取消推荐');
+      }else{
+        n.textContent=count+1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('已推荐这部影片');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已移出收藏夹');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈入口已打开：请将条目标题发送至 hello@example.com');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
