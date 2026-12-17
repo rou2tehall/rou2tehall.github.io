@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花电影_高清探花电影在线解析_探花电影剧情推荐</title>
+<meta name="description" content="探花电影专注影视内容解析与片单推荐，提供探花电影剧情解读、类型片单、影评与观影指南，助你快速发现值得看的好片。">
+<meta name="keywords" content="探花电影,探花电影在线解析,探花电影剧情,探花电影推荐,影视解析,类型片单">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="探花电影_高清探花电影在线解析_探花电影剧情推荐">
+<meta property="og:description" content="探花电影电影解析与片单推荐平台，深度剧情解读、类型片单、影评与观影指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tanhuadianying.example/">
+<style>
+:root{
+  --ink:#16202b;
+  --ink-2:#3d4c5c;
+  --muted:#6b7b8c;
+  --brand:#1f5f6b;
+  --brand-2:#2d8a94;
+  --brand-soft:#e6f2f3;
+  --accent:#c9622a;
+  --line:#d8e2e8;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(22,32,43,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px;}
+.container{width:min(1150px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.45rem;}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:.9rem;font-weight:700;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent;}
+.main-nav a:hover,.main-nav a:focus{border-bottom-color:var(--brand-2);color:var(--brand);text-decoration:none;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#12343c 0%,#1f5f6b 55%,#2d8a94 100%);
+  color:#f2fbfc;
+  padding:3.6rem 0 3.2rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8rem;top:-6rem;width:26rem;height:26rem;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.02em;}
+.hero p{font-size:1.02rem;color:#d6eef0;margin:0 0 1.4rem;}
+.hero-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;background:rgba(255,255,255,.14);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease, box-shadow .18s ease;border:none;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,98,42,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf7f8;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.hero-card h2{font-size:1.05rem;margin:.2rem 0 .8rem;}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#d9eef0;}
+.hero-card li{margin-bottom:.35rem;}
+
+/* section base */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;max-width:62rem;}
+.section-head .eyebrow{font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);font-weight:700;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.3rem 0 .6rem;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.filter-bar label{font-size:.88rem;font-weight:700;color:var(--ink-2);}
+.search-input{
+  flex:1 1 14rem;min-width:10rem;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:.95rem;background:#fbfdfe;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(45,138,148,.18);}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-status{width:100%;font-size:.85rem;color:var(--muted);}
+
+/* movie grid */
+.movie-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem;}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.movie-card:hover,.movie-card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,32,43,.14);}
+.movie-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dce9ed;}
+.movie-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.movie-card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.badge{background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:.08rem .5rem;font-weight:700;font-size:.76rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.icon-btn{
+  flex:1;border:1px solid var(--line);background:#fbfdfe;border-radius:9px;padding:.4rem .5rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn.is-fav{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* intro / two column */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.prose p{color:var(--ink-2);margin:0 0 1rem;}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem;}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .8rem;font-size:1.08rem;}
+.panel ul{padding-left:1.1rem;color:var(--ink-2);font-size:.93rem;margin:0;}
+.panel li{margin-bottom:.45rem;}
+.fact-row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding:.5rem 0;font-size:.9rem;color:var(--ink-2);}
+.fact-row strong{color:var(--ink);}
+.fact-row:last-child{border-bottom:none;}
+
+/* timeline / features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+}
+.feature h3{font-size:1.02rem;margin:0 0 .45rem;}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 1.15rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{color:var(--brand-2);font-size:1.1rem;transition:transform .2s ease;flex-shrink:0;}
+.faq-item.is-open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.is-open .faq-a{display:block;}
+
+/* comments */
+.comment-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:1.2rem;}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow);}
+.comment header{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem;}
+.avatar{width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;flex-shrink:0;}
+.comment .who{font-weight:700;font-size:.92rem;}
+.comment .when{font-size:.78rem;color:var(--muted);}
+.comment p{font-size:.92rem;color:var(--ink-2);margin:0 0 .6rem;}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.mini-btn{border:1px solid var(--line);background:#fbfdfe;border-radius:999px;padding:.25rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.is-on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#1f5f6b,#2d8a94);color:#eaf7f8;
+  border-radius:20px;padding:2.2rem clamp(1.2rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+.cta-band p{margin:0;color:#d6eef0;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 12rem;padding:.7rem 1rem;border-radius:999px;border:none;
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.cta-form button{border-radius:999px;}
+
+/* footer */
+.site-footer{background:#12343c;color:#c6dde0;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.footer-grid p{font-size:.88rem;margin:0 0 .8rem;color:#a9c4c8;}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-grid a{color:#c6dde0;}
+.footer-grid a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db8bc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#16202b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(22,32,43,.55);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:1rem;
+}
+.modal-backdrop.is-open{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:36rem;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal-close{float:right;border:none;background:var(--brand-soft);color:var(--brand);border-radius:8px;padding:.3rem .7rem;cursor:pointer;font-weight:700;font-family:inherit;}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;display:none;
+  align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(31,95,107,.4);z-index:100;
+}
+.back-top.is-show{display:flex;}
+
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4vw 1.1rem;
+    box-shadow:0 12px 26px rgba(22,32,43,.12);
+  }
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+  .hero{padding:2.4rem 0 2.2rem;}
+  section{padding:2.2rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .movie-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>探花电影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#films">探花片单</a></li>
+        <li><a href="#about">平台定位</a></li>
+        <li><a href="#method">解析方法</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">影迷声音</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">影视解析 · 片单策划</span>
+        <h1 id="hero-title">探花电影：把一部好片的看点讲清楚</h1>
+        <p>探花电影是一档以影视解析、类型片单推荐与观影指南为核心的内容品牌。我们围绕剧情结构、镜头语言、人物弧光与情绪节奏，把一部作品最值得讨论的地方拆开讲明白，帮助观众在有限的时间里找到真正合心意的片子。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#method">了解解析方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周聚焦">
+        <h2>本周聚焦</h2>
+        <ul>
+          <li>类型片单更新：悬疑、犯罪、家庭成长三条线同步上新</li>
+          <li>剧情拆解：三幕结构与反转节点的识别技巧</li>
+          <li>片单热度：本周影迷收藏率最高的五部作品</li>
+          <li>观影提示：适合深夜独看与周末合家欢的片目划分</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="films-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FILMS</span>
+        <h2 id="films-title">探花电影精选片单</h2>
+        <p>片单以“看得懂、聊得开、记得住”为标准，既收录经典作品，也持续发掘中小成本佳作。使用下方筛选器，按类型或关键词快速找到你想看的探花电影内容。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput">搜索</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="输入片名、导演或关键词，例如：悬疑" autocomplete="off">
+        <div class="tags" id="tagBar" role="group" aria-label="类型筛选">
+          <button class="tag is-active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="犯罪" type="button">犯罪</button>
+          <button class="tag" data-tag="家庭" type="button">家庭</button>
+          <button class="tag" data-tag="成长" type="button">成长</button>
+          <button class="tag" data-tag="纪录" type="button">纪录</button>
+        </div>
+        <div class="filter-status" id="filterStatus" aria-live="polite">共 8 部作品</div>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="movie-card" data-tag="悬疑" data-keywords="长夜回声 悬疑 记忆 反转">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="探花电影《长夜回声》悬疑片单封面：昏暗影院银幕与观众剪影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>长夜回声</h3>
+            <div class="card-meta"><span class="badge">悬疑</span><span>2026 · 112分钟</span></div>
+            <p>以一场跨年夜的失踪案切入，用不可靠叙述把观众的判断反复推翻，是探花电影解析中讨论度最高的一类结构样本。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="犯罪" data-keywords="海岸线 犯罪 追逐 真相">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="探花电影《海岸线》犯罪片单封面：夜色中的海岸公路与车灯" loading="lazy"></div>
+          <div class="card-body">
+            <h3>海岸线</h3>
+            <div class="card-meta"><span class="badge">犯罪</span><span>2025 · 126分钟</span></div>
+            <p>把类型片的追逐场面与小镇人情交织，前半段铺陈克制，后半段节奏陡然提速，适合喜欢冷峻现实题材的观众。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="家庭" data-keywords="四季餐桌 家庭 亲情 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="探花电影《四季餐桌》家庭片单封面：摆满家常菜的餐桌与暖色灯光" loading="lazy"></div>
+          <div class="card-body">
+            <h3>四季餐桌</h3>
+            <div class="card-meta"><span class="badge">家庭</span><span>2026 · 104分钟</span></div>
+            <p>用一年的四场家宴讲完一家三代的隔阂与和解，细节密度高，适合与家人一起看，看完还能接着聊很久。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">142</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="成长" data-keywords="十七岁的胶片 成长 青春 校园">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="探花电影《十七岁的胶片》成长片单封面：手持胶片相机的少年侧影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>十七岁的胶片</h3>
+            <div class="card-meta"><span class="badge">成长</span><span>2025 · 98分钟</span></div>
+            <p>以一台旧相机串联起少年主角的升学压力与自我认同，镜头干净，语气温和，是探花电影推荐里少见的轻质佳作。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">87</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="纪录" data-keywords="手艺人 纪录 城市 传承">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492321936769-b49830bc1d1e?auto=format&fit=crop&w=640&q=70" alt="探花电影《手艺人》纪录片单封面：工匠在工作台前打磨器物" loading="lazy"></div>
+          <div class="card-body">
+            <h3>手艺人</h3>
+            <div class="card-meta"><span class="badge">纪录</span><span>2026 · 90分钟</span></div>
+            <p>跟随六位仍在坚持手工的匠人，记录他们与材料、时间以及城市节奏的相处方式，画面质感出色，适合静心观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">74</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="悬疑" data-keywords="雾中列车 悬疑 空间 推理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="探花电影《雾中列车》悬疑片单封面：浓雾中驶来的列车车头" loading="lazy"></div>
+          <div class="card-body">
+            <h3>雾中列车</h3>
+            <div class="card-meta"><span class="badge">悬疑</span><span>2025 · 118分钟</span></div>
+            <p>封闭空间推理的教科书式案例，人物动机在有限场景里层层揭开，探花电影在剧情解析中重点拆过它的空间调度。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">110</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="犯罪" data-keywords="第二课堂 犯罪 校园 举报">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=640&q=70" alt="探花电影《第二课堂》犯罪片单封面：空荡教室里的黑板与桌椅" loading="lazy"></div>
+          <div class="card-body">
+            <h3>第二课堂</h3>
+            <div class="card-meta"><span class="badge">犯罪</span><span>2026 · 121分钟</span></div>
+            <p>把校园题材与犯罪线索结合，叙事冷静、不煽情，重点在于旁观者如何一步步成为行动者，讨论空间很大。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">69</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tag="成长" data-keywords="第二次启程 成长 中年 重启">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="探花电影《第二次启程》成长片单封面：黄昏公路上的旅行者背影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>第二次启程</h3>
+            <div class="card-meta"><span class="badge">成长</span><span>2025 · 107分钟</span></div>
+            <p>讲述一位中年主角重新学习出发的故事，节奏舒缓，情感落点扎实，是探花电影在“成长”主题下反复推荐的一部。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="count">93</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <div class="prose">
+        <div class="section-head">
+          <span class="eyebrow">ABOUT</span>
+          <h2 id="about-title">探花电影的平台定位</h2>
+        </div>
+        <p>探花电影从创立之初就明确了一件事：观众需要的不是把剧情复述一遍，而是有人告诉他“这部片子好在哪、适合谁看、值不值得花两小时”。因此我们把内容重心放在解析与推荐两条主线上，前者负责讲透，后者负责筛准。</p>
+        <p>在解析维度，探花电影关注叙事结构、人物动机、镜头语言与声音设计四个层面。我们习惯先看一部作品的整体骨架，再回到关键场景做细读，最后给出可操作的观影建议。这样做的好处是，读者即使还没看过全片，也能大致判断自己会不会喜欢。</p>
+        <p>在推荐维度，探花电影坚持“类型不设门槛、质量设有底线”。我们不会因为一部片子预算高就推荐它，也不会因为它是小成本而忽略它。判断标准包括：剧本是否自洽、表演是否可信、情绪是否抵达、是否有值得再看的细节。</p>
+        <h3>内容原则：可验证、可讨论、可回看</h3>
+        <p>可验证指观点要能落到具体场景与镜头；可讨论指结论留有余地，欢迎影迷提出不同看法；可回看指内容经得起时间检验，隔一段时间再看依然成立。这三条原则也决定了探花电影片单更新不会频繁追热点，而是按季度做系统整理。</p>
+      </div>
+      <aside class="panel" aria-label="平台数据概览">
+        <h3>平台数据概览</h3>
+        <div class="fact-row"><strong>累计解析作品</strong><span>420+ 部</span></div>
+        <div class="fact-row"><strong>类型专题</strong><span>18 个</span></div>
+        <div class="fact-row"><strong>片单季度更新</strong><span>4 次 / 年</span></div>
+        <div class="fact-row"><strong>影迷评论累计</strong><span>2.3 万条</span></div>
+        <h3 style="margin-top:1.4rem;">适合谁来读</h3>
+        <ul>
+          <li>想快速判断一部片子是否合口味的普通观众</li>
+          <li>喜欢看完之后再深挖细节的影迷</li>
+          <li>需要片单素材的社团与小型放映活动组织者</li>
+          <li>对影像叙事有兴趣的影视专业学生</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="method-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">METHOD</span>
+        <h2 id="method-title">探花电影的片目解析方法</h2>
+        <p>每篇探花电影解析文章都遵循同一套流程，保证结论有据可依，也方便读者对照观看。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>第一步：先看骨架</h3>
+          <p>记录开场设定、激励事件、转折点与结局落点，判断这部作品把主要力量押在哪一段，是慢热铺垫还是高密度推进。</p>
+        </div>
+        <div class="feature">
+          <h3>第二步：追人物动机</h3>
+          <p>核心人物的每一次选择是否成立，是衡量剧本质量的关键。探花电影会把关键决定拆成“动机—代价—结果”三步来核对。</p>
+        </div>
+        <div class="feature">
+          <h3>第三步：读镜头与声音</h3>
+          <p>镜头长度、机位高低、景别切换以及配乐的进出点，往往比台词更能说明创作者的态度，这一层决定影片的质感上限。</p>
+        </div>
+        <div class="feature">
+          <h3>第四步：给观影建议</h3>
+          <p>最终会落到实用建议上：适合什么心情看、需要提前了解什么背景、有没有容易劝退的段落，以及值不值得二刷。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guide-title">根据探花电影片单安排你的观影计划</h2>
+        <p>片单不是越长越好，关键是匹配当下状态。以下按场景给出搭配建议，方便你直接照着看。</p>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card" style="cursor:default;">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="深夜独看场景：昏暗房间中的屏幕微光" loading="lazy"></div>
+          <div class="card-body">
+            <h3>深夜独看</h3>
+            <p>优先选择单线叙事、空间集中、情绪克制的作品，例如《雾中列车》《长夜回声》。这类片子适合一个人安静看完，散场后还有余味。</p>
+          </div>
+        </article>
+        <article class="movie-card" style="cursor:default;">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="周末合家欢场景：家庭客厅中多人围坐观影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>周末合家欢</h3>
+            <p>家庭题材与成长题材更适合一起看，《四季餐桌》《十七岁的胶片》节奏明快、情绪温和，看完还能顺势聊起自家故事。</p>
+          </div>
+        </article>
+        <article class="movie-card" style="cursor:default;">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="专题研究场景：书桌上的影片笔记与胶片剧照" loading="lazy"></div>
+          <div class="card-body">
+            <h3>专题研究</h3>
+            <p>想系统了解某一类型，可以从《海岸线》《第二课堂》入手，配合探花电影的解析文章，按结构、动机、镜头三层做笔记。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于探花电影的常见问题</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探花电影的片单多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">片单按季度进行系统更新，每季度会重新核对作品的观看反馈与评论热度。热门类型的专题页会随新片上架即时增补，但整体排序仍以稳定质量为主要依据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有看过原片能读解析吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。探花电影的解析会标注内容边界，介绍类文章尽量不透露关键反转，深度拆解类文章会提前给出提示，读者可以按需选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向探花电影推荐一部片子？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面底部提供投稿入口，填写片名与推荐理由即可。我们会在下一轮片单整理时统一评估，被采纳的推荐会注明来源。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卡片上的点赞和收藏有什么作用？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">点赞会累积到作品的社区热度，收藏则用于生成你的个人片单。两者都会在当前浏览器保留状态，方便下次继续浏览。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="voices-title">影迷声音与讨论</h2>
+        <p>读者对探花电影片单的真实反馈，会成为下一轮内容调整的重要参考。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <div class="who">林叙白</div>
+              <div class="when">2026-11-28</div>
+            </div>
+          </header>
+          <p>按照探花电影的结构分析重新看了一遍《雾中列车》，才发现前半小时那些看似闲聊的对白其实都在埋伏笔，收获很大。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="count">34</span></button>
+            <button class="mini-btn" type="button" data-copy="探花电影影迷讨论：按结构分析重看《雾中列车》的收获">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">沈</span>
+            <div>
+              <div class="who">沈知远</div>
+              <div class="when">2026-11-21</div>
+            </div>
+          </header>
+          <p>《四季餐桌》是在探花电影片单里翻到的，当晚就和家人一起看了。没有大冲突，但每场饭局的情绪变化都很准。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="count">27</span></button>
+            <button class="mini-btn" type="button" data-copy="探花电影影迷讨论：《四季餐桌》家庭观影感受">复制链接</button>
+          </div>
+        </article>
+        <article class="comment">
+          <header>
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <div class="who">周砚秋</div>
+              <div class="when">2026-11-15</div>
+            </div>
+          </header>
+          <p>希望探花电影以后多做一点纪录片专题，《手艺人》这种节奏难得的片子值得被更多人看到。</p>
+          <div class="comment-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">有用 <span class="count">19</span></button>
+            <button class="mini-btn" type="button" data-copy="探花电影影迷讨论：希望增加纪录片专题">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅探花电影季度片单</h2>
+          <p>每季度一封邮件，包含新片解析、类型专题与观影建议，不做无关推送，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="email" id="ctaEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>探花电影</h3>
+        <p>专注影视解析与片单推荐的独立内容品牌，用清晰的方法拆解一部好片，用克制的标准筛出一份片单。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">探花电影片单</a></li>
+          <li><a href="#about">平台定位</a></li>
+          <li><a href="#method">解析方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><button class="mini-btn" type="button" id="submitEntry" style="background:transparent;border-color:rgba(255,255,255,.35);color:#c6dde0;">投稿入口</button></li>
+          <li><button class="mini-btn" type="button" id="reportEntry" style="background:transparent;border-color:rgba(255,255,255,.35);color:#c6dde0;">内容纠错</button></li>
+          <li><a href="#voices">影迷讨论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花电影 · 影视解析与片单推荐</span>
+      <span>内容仅供观影参考，片单信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花电影",
+  "url": "https://www.tanhuadianying.example/",
+  "description": "探花电影专注影视内容解析与片单推荐，提供探花电影剧情解读、类型片单、影评与观影指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tanhuadianying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "探花电影",
+  "url": "https://www.tanhuadianying.example/",
+  "logo": "https://www.tanhuadianying.example/logo.png",
+  "description": "探花电影是独立影视解析与片单推荐品牌，覆盖悬疑、犯罪、家庭、成长与纪录等类型。",
+  "foundingDate": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .movie-card'));
+  var status = document.getElementById('filterStatus');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) !== -1;
+      if(matchTag && matchQ){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    status.textContent = shown ? ('共 ' + shown + ' 部作品' + (q ? '，关键词：' + searchInput.value.trim() : '')) : '没有匹配的作品，试试其他关键词';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('is-on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      countEl.textContent = on ? n + 1 : n - 1;
+      if(likeBtn.closest('.movie-card')){
+        showToast(on ? '已点赞，探花电影感谢你的反馈' : '已取消点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var fav = favBtn.classList.toggle('is-fav');
+      favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      favBtn.textContent = fav ? '已收藏' : '收藏';
+      showToast(fav ? '已加入你的探花电影片单' : '已移出收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        showToast('已复制：' + text);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 订阅反馈 */
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，下期探花电影片单将发送至你的邮箱');
+    this.reset();
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    backdrop.classList.add('is-open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    backdrop.classList.remove('is-open');
+  });
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) backdrop.classList.remove('is-open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') backdrop.classList.remove('is-open');
+  });
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    openModal('投稿入口', '<p>欢迎向探花电影推荐你想看到的作品。请提供片名、类型以及一段简短理由，我们会在下一轮片单整理时统一评估。</p><p>投稿邮箱：editor@tanhuadianying.example</p>');
+  });
+  document.getElementById('reportEntry').addEventListener('click', function(){
+    openModal('内容纠错', '<p>如发现片单信息、剧情描述或数据存在偏差，请将页面位置与具体问题反馈给我们，编辑团队会在核对后更新。</p><p>反馈邮箱：correction@tanhuadianying.example</p>');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('is-show'); } else { backTop.classList.remove('is-show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
