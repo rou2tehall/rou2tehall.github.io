@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人爿_成人爿在线观看指南_成人爿资源导航</title>
+<meta name="description" content="成人爿是一个面向成年观众的资源导航与内容解说站点，提供主题分类、观看指引、更新动态与使用建议，帮助用户高效找到所需内容。">
+<meta name="keywords" content="成人爿,成人爿在线观看,成人爿资源导航,成人内容指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="成人爿_成人爿在线观看指南_成人爿资源导航">
+<meta property="og:description" content="成人爿资源导航与观看指南，主题分类、更新动态与使用建议一站式呈现。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#3a24b3;
+  --brand-soft:#ece8ff;
+  --accent:#ff5d8f;
+  --ink:#1c1a2e;
+  --ink-2:#4a4763;
+  --muted:#7b7896;
+  --line:#e2def5;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,36,179,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;color:var(--brand-deep);
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;max-width:38vw;padding:.45rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-box input::placeholder{color:#a5a2bd}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.48rem .85rem;font-size:.9rem;font-weight:700;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(255,93,143,.22),transparent 70%),
+    linear-gradient(160deg,#f2eeff 0%,#fbf7ff 55%,#f7f6fd 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,2.9rem);line-height:1.22;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(91,61,245,.18) 62%);
+}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:12px;font-weight:700;
+  font-size:.98rem;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.3}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-media .badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(28,26,46,.78);color:#fff;
+  padding:.45rem .85rem;border-radius:12px;font-size:.8rem;backdrop-filter:blur(6px);
+}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:44rem}
+.section-head .kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s;
+}
+.about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc6f7}
+.about-card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-deep)}
+.about-card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.about-card .ic{
+  width:2.3rem;height:2.3rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.6rem;
+}
+
+/* Filter + cards */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfc6f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.18rem .6rem;border-radius:6px;
+}
+.card h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.88rem;flex:1}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;color:var(--ink-2);display:flex;gap:.35rem;align-items:center;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#ffe9f0;border-color:var(--accent);color:#c9184a;font-weight:700}
+.fav-btn{
+  border:none;background:transparent;font-size:.82rem;color:var(--muted);
+  display:flex;gap:.3rem;align-items:center;padding:.3rem .2rem;
+}
+.fav-btn.saved{color:var(--brand-deep);font-weight:700}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);padding:2.2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:linear-gradient(180deg,#fff,#fbfaff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.15rem;position:relative;transition:.25s;
+}
+.step:hover{border-color:#cfc6f7;transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-size:1.6rem;font-weight:800;color:var(--brand);
+  opacity:.28;line-height:1;margin-bottom:.5rem;letter-spacing:1px;
+}
+.step h3{margin:0 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* News + FAQ two column */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  transition:.22s;
+}
+.news-item:hover{border-color:#cfc6f7;box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.news-item h3{margin:.25rem 0 .35rem;font-size:1rem}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:.95rem 1.1rem;
+  font-size:.96rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:.8rem;
+}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:.25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.9rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#7b5cf0 55%,#a35bff 100%);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(91,61,245,.28);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;color:#fff}
+.cta p{max-width:36rem;margin:0 auto 1.5rem;color:rgba(255,255,255,.9);font-size:.98rem}
+.cta .btn-white{background:#fff;color:var(--brand-deep)}
+.cta .btn-white:hover{background:#f2eeff;color:var(--brand-deep);transform:translateY(-2px)}
+.cta .btn-outline{border:1px solid rgba(255,255,255,.6);color:#fff;background:transparent}
+.cta .btn-outline:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* Footer */
+.site-footer{
+  background:#17152a;color:#cfcbe6;margin-top:1rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a9a4c6;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#cfcbe6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8e89ac;
+}
+.disclaimer{font-size:.8rem;color:#8e89ac;line-height:1.7}
+
+/* Toast + to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:rgba(23,21,42,.94);color:#fff;padding:.72rem 1.25rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap}
+  .main-nav{display:none;width:100%;order:3}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .search-box{order:2}
+  .search-box input{width:9rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  .about-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .cta{padding:1.8rem 1.2rem}
+}
+@media (max-width:480px){
+  .search-box input{width:7.2rem;font-size:.85rem}
+  .hero-stats{gap:1.1rem}
+  .logo{font-size:1.15rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成人爿",
+  "url":"https://www.example.com/",
+  "description":"成人爿是面向成年观众的资源导航与内容解说站点，提供主题分类、观看指引与更新动态。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"成人爿","url":"https://www.example.com/"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="成人爿 首页"><span class="dot" aria-hidden="true"></span>成人爿</a>
+
+    <form class="search-box" role="search" onsubmit="return false;">
+      <input id="searchInput" type="search" placeholder="搜索主题 / 内容" aria-label="搜索内容">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#about">特色</a></li>
+        <li><a href="#topics">主题</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ADULT THEME NAVIGATION</span>
+        <h1 id="hero-title">成人爿：<em>成年观众</em>的内容导航与主题解说</h1>
+        <p>成人爿聚焦成年人群的兴趣主题，用分类清晰、说明透明的方式整理资源线索，配合观看指引与更新动态，让每一次检索都更直接、更安心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览主题分类</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong>已收录主题</div>
+          <div><strong>18</strong>细分方向</div>
+          <div><strong>每日</strong>动态更新</div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="成人爿页面主视觉：夜间城市灯光，象征成年观众的内容探索场景" loading="eager" width="900" height="675">
+        <figcaption class="badge">成人爿 · 主题导航</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why 成人爿</span>
+        <h2 id="about-title">成人爿的四个核心特色</h2>
+        <p>我们从成年观众的真实检索习惯出发，把复杂分散的信息整理成结构化的主题入口，减少无效尝试，提高访问效率。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="ic" aria-hidden="true">分</div>
+          <h3>分类结构清晰</h3>
+          <p>成人爿按题材、节奏、时长与使用场景四个维度拆解主题，每个入口都配有一段简明说明，帮助用户在进入前就判断是否符合预期。</p>
+        </article>
+        <article class="about-card">
+          <div class="ic" aria-hidden="true">评</div>
+          <h3>人工策展说明</h3>
+          <p>所有推荐条目都附带人工撰写的简介与适用提示，避免仅凭标题猜测内容。成人爿坚持说明先于链接，让信息本身具备参考价值。</p>
+        </article>
+        <article class="about-card">
+          <div class="ic" aria-hidden="true">更</div>
+          <h3>动态更新节奏</h3>
+          <p>站点保持每日巡检与每周整理，新增主题、下线条目都会在动态栏留下记录，方便长期关注的用户快速回溯变化。</p>
+        </article>
+        <article class="about-card">
+          <div class="ic" aria-hidden="true">护</div>
+          <h3>成年边界意识</h3>
+          <p>成人爿面向成年用户，页面反复提示年龄门槛与自我管理建议，倡导理性使用、适度浏览，并尊重所在地法律法规与平台规则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Topics</span>
+        <h2 id="topics-title">成人爿主题分类一览</h2>
+        <p>点击下方标签筛选，或在上方搜索框输入关键词，页面会即时过滤出匹配的主题条目。所有条目均为站内说明性内容。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="主题标签筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="剧情" role="tab" aria-selected="false">剧情方向</button>
+        <button class="chip" data-filter="沙龙" role="tab" aria-selected="false">沙龙对谈</button>
+        <button class="chip" data-filter="影像" role="tab" aria-selected="false">影像解说</button>
+        <button class="chip" data-filter="生活" role="tab" aria-selected="false">生活话题</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="剧情" data-keywords="剧情 成人 叙事 短篇 节奏">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="成人爿剧情方向主题配图：电影放映厅的暖色灯光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">剧情</span>
+            <h3>成人爿剧情方向：短篇叙事的节奏拆解</h3>
+            <p>从开场铺垫到情绪转折，梳理短篇叙事常见的三段式结构，帮助观众理解节奏变化背后的设计逻辑。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128"><span aria-hidden="true">♥</span><span class="num">128</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="沙龙" data-keywords="沙龙 对谈 话题 观点 成年人">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="成人爿沙龙对谈主题配图：围坐交谈的人群剪影" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">沙龙对谈</span>
+            <h3>成人爿沙龙对谈：成年人如何讨论敏感话题</h3>
+            <p>以对谈形式呈现不同立场的声音，强调倾听与边界感，讨论公共空间中谈及相关话题时的表达方式。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96"><span aria-hidden="true">♥</span><span class="num">96</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影像" data-keywords="影像 解说 摄影 镜头 审美">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="成人爿影像解说主题配图：摄影机与胶片的光影特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">影像解说</span>
+            <h3>成人爿影像解说：镜头语言与氛围营造</h3>
+            <p>结合景别、光线与色彩三要素，讲解画面如何传递情绪，并给出可对照观察的赏析方法。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="154"><span aria-hidden="true">♥</span><span class="num">154</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-keywords="生活 话题 关系 沟通 日常">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="成人爿生活话题配图：书桌、咖啡与笔记本的日常场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">生活话题</span>
+            <h3>成人爿生活话题：关系中的沟通与边界</h3>
+            <p>讨论成年人日常关系中的沟通习惯与边界意识，提供可实践的表达框架与自检清单。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="77"><span aria-hidden="true">♥</span><span class="num">77</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影像" data-keywords="影像 声音 配乐 情绪 场景">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=700&q=70" alt="成人爿影像解说配图：录音设备与声波概念画面" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">影像解说</span>
+            <h3>成人爿声音解析：配乐如何左右情绪走向</h3>
+            <p>从节拍、音色与留白三个角度，说明声音设计在场景中的作用，并给出入门级聆听练习。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="112"><span aria-hidden="true">♥</span><span class="num">112</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-keywords="剧情 人物 设定 冲突 结构">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="成人爿剧情方向配图：夜晚街头的灯牌与行人" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">剧情</span>
+            <h3>成人爿人物设定：冲突如何推动情节</h3>
+            <p>解析人物动机与外部冲突的配比关系，说明为什么合理设定比激烈场面更能支撑叙事张力。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="89"><span aria-hidden="true">♥</span><span class="num">89</span></button>
+              <button class="fav-btn" aria-label="收藏该条目">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的成人爿主题，请更换关键词或清空筛选条件。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">成人爿观看指引：四步完成高效检索</h2>
+        <p>为了让首次访问的用户也能快速上手，成人爿把使用流程拆成四个稳定步骤，每一步都对应页面上的明确入口。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认年龄与目标</h3>
+          <p>进入成人爿前请先确认已满十八周岁，并明确本次想解决的具体需求，是了解概念、寻找话题还是查看动态。</p>
+        </article>
+        <article class="step">
+          <h3>选择分类或搜索</h3>
+          <p>使用顶部搜索框输入关键词，或在主题区点击标签完成筛选。成人爿会即时显示匹配结果并给出无结果提示。</p>
+        </article>
+        <article class="step">
+          <h3>阅读说明再决定</h3>
+          <p>每个条目都附有简介与适用提示，请先阅读说明判断是否符合预期，再决定是否继续查看相关延伸内容。</p>
+        </article>
+        <article class="step">
+          <h3>收藏并跟踪更新</h3>
+          <p>对感兴趣的主题可点击收藏记录状态，配合动态栏的更新记录，便于后续回访与对比。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS + FAQ -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="news-title">成人爿动态与常见问题</h2>
+        <p>左侧为近期站内动态记录，右侧为访问成人爿时最常被问到的问题，点击即可展开查看说明。</p>
+      </div>
+
+      <div class="two-col">
+        <ul class="news-list">
+          <li class="news-item">
+            <time datetime="2026-12-01">2026年12月1日</time>
+            <h3>成人爿完成冬季主题整理</h3>
+            <p>本次整理重新归并了剧情与影像两条主线下的条目，补充了说明文字，并下线了三条内容过时的记录。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-24">2026年11月24日</time>
+            <h3>搜索过滤能力优化上线</h3>
+            <p>成人爿的搜索框现在支持与标签筛选联动，输入关键词后会同步隐藏不匹配的卡片，并给出空结果提示。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-15">2026年11月15日</time>
+            <h3>新增沙龙对谈条目与说明</h3>
+            <p>围绕敏感话题的公开讨论方式，站点新增一篇对谈类条目，重点呈现倾听与边界意识的实践建议。</p>
+          </li>
+          <li class="news-item">
+            <time datetime="2026-11-06">2026年11月6日</time>
+            <h3>成人爿移动端阅读体验调整</h3>
+            <p>针对小屏设备调整了导航折叠方式与卡片间距，避免误触，并提高了正文的可读字号与对比度。</p>
+          </li>
+        </ul>
+
+        <div class="faq" id="faq">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">成人爿适合哪些人浏览？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>成人爿面向已满十八周岁的成年用户，尤其适合希望通过结构化说明了解相关主题、并具备自我管理能力的读者。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">页面上的条目会持续更新吗？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>会。成人爿保持每日巡检与每周整理，新增与下线记录都会在动态栏留下时间标注，方便用户回溯变化。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">搜索没有结果时怎么办？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>可以先清空标签筛选，或换用更宽泛的关键词，例如只输入主题方向。页面会显示空结果提示帮助你调整条件。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">收藏和点赞会保存多久？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>点赞与收藏状态在本次浏览会话内保持可见，刷新页面后会恢复初始状态，仅用于交互演示与快速标记。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">从成人爿开始，建立自己的主题索引</h2>
+        <p>把零散的兴趣点整理成有结构的清单，是成年观众管理注意力的第一步。成人爿提供分类、说明与更新记录，帮助你持续累积可用的参考。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-white" href="#topics">回到主题分类</a>
+          <button class="btn btn-outline" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成人爿</h3>
+        <p>面向成年观众的资源导航与内容解说站点，坚持说明先于链接，以清晰的分类和透明的更新记录服务长期用户。</p>
+        <p class="disclaimer">成人爿仅提供主题说明与信息整理，用户须在所在地法律法规与平台规则允许的范围内使用本页内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#about">站点特色</a></li>
+          <li><a href="#topics">主题分类</a></li>
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#news">动态更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">检索步骤</a></li>
+          <li><a href="#news">更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成人爿 · 内容持续更新中</span>
+      <span>关键词：成人爿 · 主题导航 · 观看指引</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var matchTag = (activeFilter === 'all') || (tag === activeFilter);
+      var matchQ = (!q) || text.indexOf(q) !== -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    var q = searchInput.value.trim();
+    showToast(q ? ('已按“' + q + '”筛选成人爿主题') : '已显示全部主题');
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞该主题' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给好友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
